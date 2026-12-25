@@ -1,12 +1,14 @@
-<a href="https://github.com/hamzayar13/MadrasaOS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/madrasa-breakdown-still.png"><img src="assets/live/madrasa-breakdown.webp" alt="MadrasaOS opens up in 3D: its dashboard, the code behind it and its database tables. A request travels from the Fees card to the listFees function to the fees table." width="100%"></picture></a>
-
-### From the screen, through the code, to the database.
-
-That is [MadrasaOS](https://github.com/hamzayar13/MadrasaOS), one of my projects, opened up: its real dashboard, its real code and its real tables.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/thunder-still.png"><img src="assets/thunder.webp" alt="A hooded warrior in a storm raises a war hammer. Lightning strikes it, he drops to one knee and slams it into the ground, and the shockwave turns steel 3D letters into new words: Software Engineer, Full Stack Systems, Machine Learning." width="100%"></picture>
 
 I'm a software engineer in Lahore, studying at the University of Lahore. I turn requirements into reliable full-stack systems, with a growing focus on machine learning and data.
 
 [LinkedIn](https://www.linkedin.com/in/hamzah-yar-2b35b4305) · [hamzayar70@gmail.com](mailto:hamzayar70@gmail.com)
+
+### Inside MadrasaOS: from the screen, through the code, to the database
+
+<a href="https://github.com/hamzayar13/MadrasaOS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/madrasa-breakdown-still.png"><img src="assets/live/madrasa-breakdown.webp" alt="MadrasaOS opens up in 3D: its dashboard, the code behind it and its database tables. A request travels from the Fees card to the listFees function to the fees table." width="100%"></picture></a>
+
+[MadrasaOS](https://github.com/hamzayar13/MadrasaOS) opened up: its real dashboard, its real code and its real tables.
 
 ## Projects
 
@@ -87,7 +89,7 @@ I'm a software engineer in Lahore, studying at the University of Lahore. I turn 
     <td width="33%" valign="top">
       <a href="https://github.com/hamzayar13/Quote-Changer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/Quote-Changer-still.png"><img src="assets/live/Quote-Changer.webp" alt="Quote Changer running" width="100%"></picture></a>
       <h3><a href="https://github.com/hamzayar13/Quote-Changer">Quote Changer</a></h3>
-      <p>Rotates motivational quotes on a timer.</p>
+      <p>Shows a new quote from a public API every three seconds.</p>
       <p><sub>React</sub></p>
     </td>
   </tr>
@@ -100,4 +102,4 @@ I'm a software engineer in Lahore, studying at the University of Lahore. I turn 
 | **Shipping with** | React, Node.js, Express, MongoDB, MySQL, Firebase, Socket.IO, Vite |
 | **Exploring** | Python, machine learning fundamentals, data analysis, LLM applications |
 
-<sub>Screens show the real projects running with sample data.</sub>
+<sub>Screens show the real projects running with sample data. The hammer scene is modelled and rendered in code with Blender: <a href="animation">see the source</a>.</sub>
